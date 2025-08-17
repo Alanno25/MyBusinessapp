@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">MyBusinessapp</string>
+    <string name="full_name_text">Supanut Narunartmontree</string>
+    <string name="title_text">Business Card</string>
+    <string name="tel_text">095-470-5717</string>
+    <string name="social_text">"@toon_supanut"</string>
+    <string name="email_text">"6966toon@gmail.com"</string>
+</resources>
